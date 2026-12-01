@@ -12,7 +12,7 @@ export default function AcmWebLead() {
       line="Leading a 4-person team on UCSC's largest CS club site."
       metrics={[
         ["4", "person team led"],
-        ["15+", "events"],
+        ["430+", "club members"],
       ]}
     >
       <div className="space-y-3 p-5 sm:p-6">
@@ -23,7 +23,7 @@ export default function AcmWebLead() {
         </p>
         <Bullets
           items={[
-            "Built the shared UI baseline, laid the member-login foundation, and redesigned the Events page for 15+ events.",
+            "Built the shared UI baseline, navbar, and events data flow; wrote the auth scaffold the backend lead is finishing.",
             "Wrote a UI handoff guide so teammates can build in their own areas without inventing new styles.",
           ]}
         />
@@ -31,7 +31,7 @@ export default function AcmWebLead() {
           cols="sm:grid-cols-2"
           items={[
             ["4", "person team led"],
-            ["15+", "events on the new Events page"],
+            ["430+", "club members"],
           ]}
         />
         <Tags label="Skills" items={["Next.js", "TypeScript", "Tailwind CSS", "Team leadership"]} />

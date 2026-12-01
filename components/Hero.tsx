@@ -7,7 +7,6 @@ const facts: [string, string][] = [
   ["majors", "Computer Science + Computer Engineering"],
   ["gpa", "3.95 / 4.0"],
   ["graduating", "June 2028"],
-  ["seeking", "SWE internship, summer 2027"],
 ];
 
 export default function Hero() {

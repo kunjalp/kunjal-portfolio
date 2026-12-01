@@ -12,8 +12,8 @@ export default function SammysPalate() {
       when="June 2026 – Present"
       line="A web and iOS macro tracker, live on the App Store."
       metrics={[
-        ["80+", "downloads"],
-        ["233K+", "menu records"],
+        ["100+", "downloads"],
+        ["370K+", "menu records"],
         ["14", "dining halls"],
       ]}
       links={[
@@ -48,10 +48,10 @@ export default function SammysPalate() {
           <Bullets
             items={[
               "Live on the App Store, plus a web demo.",
-              "Shipped a web and iOS macro tracker that makes UCSC dining nutrition easy to find, reaching 80+ downloads.",
-              "Indexed 233K+ menu records across 14 dining halls with daily Python/Playwright scrapers on GitHub Actions (100% success over 470+ runs).",
+              "Shipped a web and iOS macro tracker that makes UCSC dining nutrition easy to find, reaching 100+ downloads.",
+              "Indexed 370K+ menu records across 14 dining halls with Python/Playwright scrapers on GitHub Actions (700+ automated runs, 98%+ success).",
               "Stored with 90+ days of history in Supabase PostgreSQL with per-user row-level security (RLS).",
-              "A Codemagic CI/CD pipeline runs on every merge, producing 64 builds and 4 App Store releases (v1.0–v1.3), with iOS builds and code-signing automated.",
+              "A Codemagic CI/CD pipeline runs on every merge, producing 65 builds and 5 App Store releases, with iOS builds and code-signing automated.",
             ]}
           />
           <div className="flex flex-wrap gap-2">
@@ -91,10 +91,10 @@ export default function SammysPalate() {
           <Metrics
             cols="sm:grid-cols-2"
             items={[
-              ["80+", "downloads"],
-              ["233K+", "menu records"],
+              ["100+", "downloads"],
+              ["370K+", "menu records"],
               ["14", "dining halls"],
-              ["4", "App Store releases"],
+              ["5", "App Store releases"],
             ]}
           />
           <Tags

@@ -19,7 +19,7 @@ type Line = { kind: "cmd" | "out" | "link" | "err" | "copy"; text: string; href?
 type Mode = "cmd" | "name" | "email" | "msg";
 
 const WHOAMI =
-  "Kunjal Purohit. CS + CE double major at UC Santa Cruz (GPA 3.95). I build embedded firmware and full-stack software. Looking for SWE internships, summer 2027.";
+  "Kunjal Purohit. CS + CE double major at UC Santa Cruz (GPA 3.95). I build embedded firmware and full-stack software.";
 
 const INITIAL: Line[] = [
   { kind: "cmd", text: "whoami" },
