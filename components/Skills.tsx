@@ -60,7 +60,7 @@ export default function Skills() {
                   <Listing dir="completed" items={["Computer Systems & C", "Assembly Language", "Discrete Mathematics", "Linear Algebra", "Multivariable Calculus", "Differential Equations"]} />
                 </div>
                 <div>
-                  <Listing dir="honors" items={["Dean's Honors List (3x)", "American High School Principal's Award in Technology (top 2 of 600+)"]} />
+                  <Listing dir="honors" items={["Dean's Honors List (4x)", "American High School Principal's Award in Technology (top 2 of 600+)"]} />
                 </div>
                 <div>
                   <Listing dir="in-progress" items={["Data Structures & Algorithms", "Probability & Statistics"]} />
