@@ -77,8 +77,8 @@ const milestones: Milestone[] = [
     period: "May – Aug 2027",
     title: "Technology Intern, Humana",
     blurb:
-      "Incoming Technology Intern at Humana, a Fortune 500 health insurer headquartered in Louisville, Kentucky. The 12-week program runs May 24 to August 13, 2027, hybrid at the downtown headquarters.",
-    tags: ["Louisville, KY", "Hybrid", "12 weeks"],
+      "Incoming Technology Intern at Humana, a Fortune 500 health insurer headquartered in Louisville, Kentucky. The 12-week program runs May 24 to August 13, 2027, on site at the downtown headquarters.",
+    tags: ["Louisville, KY", "On site", "12 weeks"],
     icon: Briefcase,
     patches: [],
     projects: [],
