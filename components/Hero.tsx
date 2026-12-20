@@ -53,19 +53,10 @@ export default function Hero() {
                   href="/Kunjal_Purohit_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Resume for software engineering roles, PDF (opens in a new tab)"
+                  aria-label="Resume, PDF (opens in a new tab)"
                 >
                   <FileText size={16} aria-hidden />
-                  Resume: SWE
-                </FlipLink>
-                <FlipLink
-                  href="/Kunjal_Purohit_Resume_Embedded.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Resume for embedded roles, PDF (opens in a new tab)"
-                >
-                  <FileText size={16} aria-hidden />
-                  Resume: Embedded
+                  Resume
                 </FlipLink>
               </div>
 

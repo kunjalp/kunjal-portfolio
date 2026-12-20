@@ -16,7 +16,6 @@ const links = [
 ];
 
 const RESUME = "/Kunjal_Purohit_Resume.pdf";
-const RESUME_EMBEDDED = "/Kunjal_Purohit_Resume_Embedded.pdf";
 
 /** Link text whose letters roll up on hover, each a beat after the last. Screen readers get the plain label. */
 function Roll({ text }: { text: string }) {
@@ -138,19 +137,7 @@ export default function Navbar() {
               className="menu-link flex min-h-[44px] items-center gap-2 font-bold"
             >
               <FileText size={16} strokeWidth={2.2} aria-hidden />
-              Resume: SWE (PDF)
-            </a>
-          </li>
-          <li>
-            <a
-              href={RESUME_EMBEDDED}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setOpen(false)}
-              className="menu-link flex min-h-[44px] items-center gap-2 font-bold"
-            >
-              <FileText size={16} strokeWidth={2.2} aria-hidden />
-              Resume: Embedded (PDF)
+              Resume (PDF)
             </a>
           </li>
           <li>
