@@ -6,13 +6,13 @@ import Car, { CAR } from "./Car";
 const H = 140; // height of the scene band in px
 const Y0 = 112; // road level at the checkpoints
 const FLAG_H = 50;
-const N = 4;
+const N = 5;
 
 type Pt = [number, number];
 
 /**
  * The road, in real pixels so the car is never stretched. Checkpoints sit at
- * the centers of four equal columns (matching the buttons below). Between
+ * the centers of five equal columns (matching the buttons below). Between
  * checkpoints the road jogs down or up with short ramps, like a PCB trace.
  */
 function makeTrack(W: number) {

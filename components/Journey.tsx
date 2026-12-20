@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Car, ChevronLeft, ChevronRight, Code, Cpu, Radar, type LucideIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Car, ChevronLeft, ChevronRight, Briefcase, Code, Cpu, Radar, type LucideIcon } from "lucide-react";
 import Window from "./Window";
 import Track, { type TrackHandle } from "./journey/Track";
 import { jumpTo } from "./ProjectIndex";
@@ -71,6 +71,18 @@ const milestones: Milestone[] = [
       ["ACM Web Redesign", "project-acm"],
     ],
   },
+  {
+    id: "humana",
+    short: "Humana",
+    period: "May – Aug 2027",
+    title: "Technology Intern, Humana",
+    blurb:
+      "Incoming Technology Intern at Humana, a Fortune 500 health insurer headquartered in Louisville, Kentucky. The 12-week program runs May 24 to August 13, 2027, hybrid at the downtown headquarters.",
+    tags: ["Louisville, KY", "Hybrid", "12 weeks"],
+    icon: Briefcase,
+    patches: [],
+    projects: [],
+  },
 ];
 
 export default function Journey() {
@@ -91,7 +103,7 @@ export default function Journey() {
               How I got here
             </h2>
             <p className="mt-3 max-w-xl text-muted">
-              Four stops that shaped how I build. Take the wheel and drive: each checkpoint pops open as you
+              Five stops that shaped how I build. Take the wheel and drive: each checkpoint pops open as you
               reach it. Or just pick one and the car drives itself.
             </p>
 
@@ -106,7 +118,7 @@ export default function Journey() {
               />
 
               <ol
-                className="relative grid grid-cols-4"
+                className="relative grid grid-cols-5"
                 onKeyDown={(e) => {
                   if (e.key === "ArrowRight") go(active + 1);
                   if (e.key === "ArrowLeft") go(active - 1);
@@ -211,9 +223,10 @@ export default function Journey() {
               <p className="mt-4 text-[1.05rem] leading-relaxed">{current.blurb}</p>
 
               <div className="mt-5">
-                <Tags items={current.tags} label={current.id === "high-school" ? "Focus" : "Stack"} />
+                <Tags items={current.tags} label={current.id === "high-school" ? "Focus" : current.id === "humana" ? "Details" : "Stack"} />
               </div>
 
+              {current.projects.length > 0 && (
               <div className="mt-4 flex flex-wrap gap-2">
                 {current.projects.map(([label, id]) => (
                   <button key={id} type="button" onClick={() => jumpTo(id)} className="glass-btn !min-h-[36px] !px-3 !text-[0.8rem]">
@@ -222,6 +235,7 @@ export default function Journey() {
                   </button>
                 ))}
               </div>
+              )}
               </div>
             </div>
 
