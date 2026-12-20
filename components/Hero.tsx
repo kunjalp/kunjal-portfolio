@@ -48,7 +48,6 @@ export default function Hero() {
                   <Mail size={16} aria-hidden />
                   Contact me
                 </FlipLink>
-                <span aria-hidden className="hidden basis-full sm:block" />
                 <FlipLink
                   href="/Kunjal_Purohit_Resume.pdf"
                   target="_blank"
@@ -60,32 +59,27 @@ export default function Hero() {
                 </FlipLink>
               </div>
 
-              <div className="mt-3 flex flex-wrap gap-2">
-                <FlipLink
-                  href="https://github.com/kunjalp"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Kunjal on GitHub (opens in a new tab)"
-                  className="!min-h-[36px] !px-3 !text-[0.8rem]"
-                >
-                  <Github size={14} aria-hidden />
-                  GitHub
-                  <ArrowUpRight size={14} aria-hidden />
-                </FlipLink>
-                <FlipLink
-                  href="https://www.linkedin.com/in/kunjalpurohit"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Kunjal on LinkedIn (opens in a new tab)"
-                  className="!min-h-[36px] !px-3 !text-[0.8rem]"
-                >
-                  <Linkedin size={14} aria-hidden />
-                  LinkedIn
-                  <ArrowUpRight size={14} aria-hidden />
-                </FlipLink>
+              <div className="mt-4 flex flex-wrap items-center gap-x-5">
+                {[
+                  { href: "https://github.com/kunjalp", label: "GitHub", Icon: Github },
+                  { href: "https://www.linkedin.com/in/kunjalpurohit", label: "LinkedIn", Icon: Linkedin },
+                ].map(({ href, label, Icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Kunjal on ${label} (opens in a new tab)`}
+                    className="inline-flex min-h-[44px] items-center gap-1.5 text-[0.9rem] font-semibold underline decoration-[rgb(var(--edge)/0.35)] decoration-2 underline-offset-4 transition hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  >
+                    <Icon size={15} aria-hidden />
+                    {label}
+                    <ArrowUpRight size={14} aria-hidden />
+                  </a>
+                ))}
               </div>
 
-              <p className="mt-5 flex items-center gap-2 text-sm text-muted">
+              <p className="mt-1 flex items-center gap-2 text-sm text-muted">
                 <Leaf size={15} className="text-accent2" aria-hidden />
                 Click a falling pine or pinecone for something non-technical about me.
               </p>
