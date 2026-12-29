@@ -21,7 +21,7 @@ export default function FormulaSlug() {
       links={[
         {
           label: "APPS checker · GitHub",
-          href: "https://github.com/kunjalp/ETC-project",
+          href: "https://github.com/kunjalp/apps-plausibility-checker",
           aria: "Accelerator pedal (APPS) plausibility checker for Formula Slug on GitHub (opens in a new tab)",
         },
       ]}
@@ -56,7 +56,7 @@ export default function FormulaSlug() {
           <Tags items={["STM32", "C/C++", "CAN Bus", "OneWire", "DS18B20"]} />
           <div className="flex flex-wrap gap-2">
             <a
-              href="https://github.com/kunjalp/ETC-project"
+              href="https://github.com/kunjalp/apps-plausibility-checker"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Accelerator pedal (APPS) plausibility checker for Formula Slug on GitHub (opens in a new tab)"
